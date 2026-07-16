@@ -1,0 +1,22 @@
+# Python
+__pycache__/
+*.pyc
+
+# Virtual Environment
+.venv/
+venv/
+
+# PyInstaller
+build/
+dist/
+*.spec
+
+# PyCharm
+.idea/
+
+# Task data (optional)
+# Uncomment the next line if you DON'T want tasks.txt on GitHub
+# tasks.txts
+main_vi.py
+grid_demo.py
+output/
